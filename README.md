@@ -23,6 +23,7 @@ Sources ingested:
 
 ## Repository structure
 
+```text
 shopify_medallion_pipeline/
 ├── airflow/ Airflow DAGs, plugins, Docker Compose
 ├── dbt/ dbt project (models, snapshots, tests)
@@ -32,7 +33,7 @@ shopify_medallion_pipeline/
 ├── snowflake/ setup.sql, teardown.sql, permissions
 ├── docs/ Architecture, ADRs, screenshots
 └── .github/workflows/ CI (dbt compile + test on PR)
-
+```
 ## Status
 
 **Phase 0: Setup** — in progress
